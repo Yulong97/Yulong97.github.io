@@ -62,17 +62,9 @@ profile_picture:
   <span class="lang-zh">待补充...</span>
 </p>
 
-<br />
-
-<p>
-  <span class="lang-en">This page has been accessed at least</span>
-  <span class="lang-zh">本页自计数器上次重置以来至少被访问</span>
-  <a href="http://stuff.mit.edu/doc/counter-howto.html"><img
-  src="http://stuff.mit.edu/cgi/counter/yulong" alt="several"></a>
-  <span class="lang-en">times since the counter was last reset,
-  <!-- shouldn't happen, but include the disclaimer anyway -->
-  or September 6, 2022,
-  <!-- when the counter with this name was first used -->
-  whichever is more recent.</span>
-  <span class="lang-zh">次，或自 2022 年 9 月 6 日起，以较近者为准。</span>
+<p id="site-views" hidden="hidden">
+  <br />
+  {% include i18n.html en="Total site views" zh="全站累计浏览" %}
+  <strong></strong>
+  <span class="lang-zh">次</span>
 </p>
