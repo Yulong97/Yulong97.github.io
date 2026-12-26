@@ -51,18 +51,6 @@ profile_picture:
 <i>2026-05:</i>
 <span class="lang-en">One co-first-author paper is selected as <u>Best Paper Finalist</u> at <i>IEEE RFID Conference 2026</i>.</span>
 <span class="lang-zh">一篇共同一作论文入选 <i>IEEE RFID Conference 2026</i> <u>Best Paper Finalist</u>。</span>
-<br>
-<i>2023-04:</i>
-<span class="lang-en">One co-first-author article extracted <u>parasitic capacitance in conductive yarn</u> [<a href="https://www.nature.com/articles/s41467-023-38319-6">link</a>] is published at <i>Nature Communications</i> and selected as an <u>Editor's Highlight</u>.</span>
-<span class="lang-zh">一篇共同一作文章（<u>导电纱线寄生电容</u>）[<a href="https://www.nature.com/articles/s41467-023-38319-6">链接</a>] 发表于 <i>Nature Communications</i>，并入选 <u>Editor's Highlight</u>。</span>
-<br>
-<i>2022-07:</i>
-<span class="lang-en">Website is upgraded to the theme <a href="https://github.com/eliottvincent/bay">Bay</a>.</span>
-<span class="lang-zh">网站升级为 <a href="https://github.com/eliottvincent/bay">Bay</a> 主题。</span>
-<br>
-<i>2022-05:</i>
-<span class="lang-en">One co-first-author paper proposed an <u>e-textile based keypad</u> [<a href="https://pubs.acs.org/doi/abs/10.1021/acsami.2c04246">link</a>] is published at <i>ACS Applied Materials & Interfaces</i>.</span>
-<span class="lang-zh">一篇共同一作论文提出<u>基于电子织物的按键</u> [<a href="https://pubs.acs.org/doi/abs/10.1021/acsami.2c04246">链接</a>]，发表于 <i>ACS Applied Materials & Interfaces</i>。</span>
 </p>
 
 <br />
